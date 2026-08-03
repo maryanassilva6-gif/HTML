@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <tittle> Painel de Gestão de Estoque</tittle>
+    </head>
+    <body>
+
+        <header>
+            <h1> Centro de Distribuição - Controle de Estoque </h1>
+            <hr>
+        </header>
+
+        <aside>
+            <h3> Menu do Sistema </h3>
+            <ul>
+                <li><a href="#"> Visão Geral </a></li>
+                <li><a href="#"> Entrada de Materiais </a></li>
+                <li><a href="#"> Inventário </a></li>
+                <li><a href="#"> Relatórios </a></li>
+            </ul>
+            <hr>
+        </aside>
+
+        <main>
+            <section>
+                <h2> Cadastrar novo item no estoque </h2>
+                <form>
+                    <label for="sku"> Código SKU:</label><br>
+                    <input type="text" id="sku" placeholder="Ex: ELE-001" required><br><br>
+
+                    <label for="produto"> Nome do produto:</label><br>
+                    <input type="text" id="produto" placeholder="Nome do item" required><br><br>
+
+                    <label for="sku"> Categoria:</label><br>
+                    <select id="categoria" required>
+                        <option value="">Selecione uma categoria... </option>
+                        <option value="eletronicos">Eletônicos</option>
+                        <option value="ferramentas">ferramentas</option>
+                        <option value="embalagens">embalagens</option>
+                        <option value="escritorio">escritorio</option>
+                    </select><br><br>
+
+                    <label for="quantidade">Quantidade:</label><br>
+                    <input type="number" id="quantidade" min="1" required><br><br>
+
+                    <label for="Preço"> Preço Unitário (R$):</label><br>
+                    <input type="number" id="preço" step="0.01" placeholder="0.00" required><br><br>
+
+                    <label for="Data_recebimento"> Data de Recebimento:</label><br>
+                    <input type="date" id="Data_Recebimento" required><br><br>
+
+                    <button type="submit"> Cadastrar Item</button>
+                    <button type="reset"> Limpar Campos </button>
+                </form>
+            </section>
+
+            <hr>
+
+            <selection> 
+                <h2> Inventário Atual</h2>
+                <table border="1">
+                    <thead>
+                            <tr></tr>
+                        <th> SKU </th>
+                        <th> Item</th>
+                        <th> Categoria</th>
+                        <th> Qtd  em Estoque</th>
+                        <th> Preços Uniatário</th>
+                        <th> Status</th>
+
+                    </tr>
+                    </thead>
+                    <tr>
+                        <tr> 
+                            <td> ELE-102</td>
+                            <td> Teclado USB</td>
+                            <td> Eletrônicos</td>
+                            <td> 20</td>
+                            <td> Disponível</td>
+                        </tr>
+                    </tr>
+                            <td> ELE-103</td>
+                            <td> Jogo de Ferramentas</td>
+                            <td> Ferramentas</td>
+                            <td> 12</td>
+                            <td>  R$ 85,00</td>
+                            <td> Baixo Estoque</td>
+                        </tr>
+                    </tr>
+
+                            <td> ELE-105</td>
+                            <td> Caixa de papelão</td>
+                            <td> Embalagem</td>
+                            <td> 300</td>
+                            <td>  R$ 4,00</td>
+                            <td> Disponivel</td>
+                        </tr>
+                    </tr>
+                            
+                            <td> ELE-108</td>
+                            <td> Papel A4</td>
+                            <td> Escritorio</td>
+                            <td> 80</td>
+                            <td>  R$ 28,00</td>
+                            <td> Disponivel</td>
+                        </tr>
+                    </body>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3"> <strong> Total geral acumulado em estoque</strong></td>
+                            <td colspan="3"> <strong> 437 itens</strong></td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </selection>
+            <main>
+        </hr>
+        </footer>
+            <p>&copy;2026 3ºD</p>
+        </footer>
+    </body>
+</html>
